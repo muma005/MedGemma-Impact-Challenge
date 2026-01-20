@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.swp
+
+# Environments
+.venv/
+.env
+.env.*
+
+# OS/files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs/cache
+*.log
+cache/
+outputs/
+
+# ChartAssist data (avoid PHI/raw)
+chartassist/data/raw/
+# Optional: ignore cleaned if derived from sensitive sources
+# chartassist/data/cleaned/
+
+# Models and large artifacts
+chartassist/models/
+chartassist/models/base/
+chartassist/models/qlora_adapters/
+chartassist/models/gguf/
+
+# Local configs
+*.yaml.backup

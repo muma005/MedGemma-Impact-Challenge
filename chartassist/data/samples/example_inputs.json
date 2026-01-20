@@ -1,0 +1,10 @@
+[
+  {
+    "patient_id": "P001",
+    "note_text": "Patient with fever and tachycardia, hypotensive despite fluids."
+  },
+  {
+    "patient_id": "P002",
+    "note_text": "Stable post-op, tolerating diet, mild pain, vitals within normal limits."
+  }
+]

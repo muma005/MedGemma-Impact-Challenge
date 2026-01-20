@@ -1,0 +1,22 @@
+[
+  {
+    "patient_id": "P001",
+    "triage_level": "high",
+    "critical_flags": ["sepsis", "hypotension"],
+    "summary_sections": {
+      "history": "Fever, tachycardia, hypotension despite fluids",
+      "assessment": "Concern for sepsis with hemodynamic instability",
+      "plan": "Consider vasopressors, ICU evaluation"
+    }
+  },
+  {
+    "patient_id": "P002",
+    "triage_level": "low",
+    "critical_flags": [],
+    "summary_sections": {
+      "history": "Post-op course stable",
+      "assessment": "Recovering without complications",
+      "plan": "Routine monitoring and analgesia"
+    }
+  }
+]
